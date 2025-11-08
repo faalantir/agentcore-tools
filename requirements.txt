@@ -1,0 +1,6 @@
+openai
+openai-agents
+bedrock-agentcore
+bedrock-agentcore-starter-toolkit
+browser-use
+playwright
